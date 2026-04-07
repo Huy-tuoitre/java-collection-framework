@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Hashmap-hashset/Hashmap-hashset.iml" filepath="$PROJECT_DIR$/Hashmap-hashset/Hashmap-hashset.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Java-Cllection-Framework.iml" filepath="$PROJECT_DIR$/Java-Cllection-Framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/arraylist-linkedlist-jck/arraylist-linkedlist-jck.iml" filepath="$PROJECT_DIR$/arraylist-linkedlist-jck/arraylist-linkedlist-jck.iml" />
+      <module fileurl="file://$PROJECT_DIR$/comparable-comparator/comparable-comparator.iml" filepath="$PROJECT_DIR$/comparable-comparator/comparable-comparator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hashmap-linkedhashmap-tremap/hashmap-linkedhashmap-tremap.iml" filepath="$PROJECT_DIR$/hashmap-linkedhashmap-tremap/hashmap-linkedhashmap-tremap.iml" />
+    </modules>
+  </component>
+</project>
